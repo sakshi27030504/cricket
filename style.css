@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #4b007d, #6a00a8);
+    padding:60px 20px;   /* ↑ upar bhi background space */
+}
+
+/* Container */
+.main-container{
+    position:relative;
+    width:100%;
+    max-width:400px;
+    text-align:center;
+    padding-top:140px;   /* ↑ profile image ke liye space */
+}
+
+/* Profile Image */
+.profile-wrapper{
+    position:absolute;
+    top:30px;   /* ↑ card se upar aur background visible */
+    left:50%;
+    transform:translateX(-50%);
+    z-index:5;
+}
+
+.profile-wrapper img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:6px solid #fff;
+    object-fit:cover;
+    box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* Card */
+.card{
+    background:#6c2a96;
+    padding:70px 30px 30px;   /* balanced spacing */
+    border-radius:30px;
+    color:#fff;
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Live Badge */
+.live-badge{
+    display:inline-block;
+    background:#ff2e63;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:18px;
+}
+
+/* Title */
+.title{
+    font-size:28px;
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.subtitle{
+    opacity:0.8;
+    margin-bottom:20px;
+}
+
+/* Members */
+.members{
+    background:#7a3aa7;
+    padding:10px;
+    border-radius:25px;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+/* Stats */
+.stats{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.box{
+    flex:1;
+    background:#7a3aa7;
+    padding:18px;
+    border-radius:18px;
+}
+
+.box h2{
+    margin-top:8px;
+}
+
+.highlight{
+    background:linear-gradient(135deg,#ff0080,#ff8c00);
+}
+
+/* Telegram Button */
+.telegram-btn{
+    display:block;
+    text-decoration:none;
+    background:linear-gradient(90deg,#8e2de2,#ff416c);
+    padding:16px;
+    border-radius:35px;
+    color:#fff;
+    font-weight:bold;
+    margin-bottom:30px;
+    transition:0.3s;
+}
+
+.telegram-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Feature Boxes */
+.features{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.feature-box{
+    width:22%;
+    background:#7a3aa7;
+    padding:12px 8px;
+    border-radius:15px;
+    font-size:12px;
+    transition:0.3s;
+}
+
+.feature-box:hover{
+    background:#8a4ac0;
+    transform:translateY(-4px);
+}
+
+.feature-box i{
+    display:block;
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+/* Footer */
+.footer{
+    padding-top: 20px;
+    font-size:14px;
+    color: gray;
+   
+}
+
+/* Responsive */
+@media(max-width:480px){
+
+    /* .stats{
+        flex-direction:column;
+    } */
+
+    .features{
+        /* flex-wrap:wrap; */
+        gap:15px;
+        justify-content:center;
+    }
+
+    .feature-box{
+        width:40%;
+    }
+
+    .profile-wrapper img{
+        width:120px;
+        height:120px;
+    }
+
+    .profile-wrapper{
+        top:25px;
+    }
+
+    .main-container{
+        padding-top:120px;
+    }
+}
